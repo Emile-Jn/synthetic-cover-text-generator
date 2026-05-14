@@ -174,13 +174,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--temperature",
         type=float,
-        default=0.7,
+        default=1.0, # to match arithmetic coding (steganography)
         help="Sampling temperature.",
     )
     parser.add_argument(
         "--top-p",
         type=float,
-        default=0.9,
+        default=1.0, # to match arithmetic coding (steganography)
         help="Top-p (nucleus) sampling cutoff.",
     )
     parser.add_argument(
